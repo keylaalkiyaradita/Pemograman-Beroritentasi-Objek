@@ -22,9 +22,7 @@ class Serial(Tontonan):
         self.rating = rating
 
     def durasi(self) -> int:
-        # TODO: total durasi = episode x menit_per_ep
-        ...
+        return self.episode * self.menit_per_ep
 
 def urutkan_rating(daftar: list[Tontonan]) -> list[Tontonan]:
-    # TODO: urutkan berdasarkan rating (menurun)
-    ...
+    return sorted(daftar, key=lambda t: t.rating, reverse=True)
